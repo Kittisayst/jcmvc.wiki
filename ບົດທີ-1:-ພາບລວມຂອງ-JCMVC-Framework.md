@@ -57,7 +57,7 @@ extension=openssl
 
 ### 1. ດາວໂຫຼດ Framework:
 ```bash
-git clone https://github.com/yourusername/jcmvc.git
+git clone https://github.com/Kittisayst/jcmvc.git
 ```
 
 ### 2. ສ້າງໄຟລ໌ .env:
@@ -169,9 +169,9 @@ $router->get('/', 'HomeController', 'index');
 
 ## 1.6 ການຊ່ວຍເຫຼືອແລະຊັບພອດ
 
-- GitHub Repository: [github.com/yourusername/jcmvc](https://github.com/yourusername/jcmvc)
+- GitHub Repository: [github.com/Kittisayst/jcmvc](https://github.com/Kittisayst/jcmvc)
 - Documentation: [docs.jcmvc.local](https://docs.jcmvc.local)
-- Issues & Bugs: [github.com/yourusername/jcmvc/issues](https://github.com/yourusername/jcmvc/issues)
+- Issues & Bugs: [github.com/Kittisayst/jcmvc/issues](https://github.com/Kittisayst/jcmvc/issues)
 
 ຖ້າພົບບັນຫາຫຼືຕ້ອງການຄວາມຊ່ວຍເຫຼືອ, ສາມາດ:
 1. ເປີດ Issue ໃນ GitHub
